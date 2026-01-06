@@ -1,0 +1,57 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: sans-serif;
+  font-weight: bold;
+  
+}
+
+.input {
+  background-color: rgb(128, 77, 247);
+  padding: 25px;
+  cursor: pointer;
+  margin: 2px;
+  border: none;
+  border-radius: 5px;
+  width: 69px;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: bold;
+}
+
+.all {
+  background-color: rgb(77, 48, 222);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  
+ }
+
+.contant {
+  background-color: white;
+  display: flex ;
+  flex-wrap: wrap;
+  width: auto;
+  height: auto;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.cal {
+  height: 50px;
+  margin-bottom: 10px;
+  background-color: rgb(48, 43, 43);
+  border-radius: 10px;
+  border: none;
+  font-size:30px;
+  width: 285px;
+  text-align: right;
+  padding-right: 5px;
+}
+
+.box {
+  width: 138px;
+}
